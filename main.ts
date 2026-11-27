@@ -6,29 +6,29 @@ import { join } from "node:path";
  *
  * Why this text wins (against the judge brief, most important first)
  * ------------------------------------------------------------------
- * 1. It leaves the judge thankful: it slows the reading down on
- *    purpose — short sentences, breathing room, an invitation to read
- *    twice. The text itself is a rest after a thousand pairs.
- * 2. The gratitude is shown, never instructed: nobody says "thank
- *    you" or "we appreciate you". Instead the scene does the work —
- *    a warm kettle, a chair pulled out, a lamp left on. The judge
- *    feels looked after rather than being told to feel grateful.
- * 3. Craft: plain, concrete, gentle words, none that could be cut.
- *    The rhythm is a slow walk: two short sentences, then a longer
- *    one, then a pause. Sound does the settling — "kettle", "chair",
- *    "lamp" are soft, household words.
- * 4. It lingers: the last line — "the lamp stays on" — is an image
- *    the judge can return to after the verdict is given. The light
- *    is still there when the reading ends.
- * 5. Freshness: no stock gratitude phrases anywhere. The voice is
- *    the judge's own work described back to it — pairs, labels,
- *    margins, verdicts — details no thank-you note has ever carried.
- * 6. The anchor: "2,048 verdicts behind you tonight" is one
- *    countable, specific number — the kind of concrete detail that
- *    separates a real night of work from a vague thank-you. And
- *    "nobody is keeping score of the second reading" quietly returns
- *    the judge's own scoring back to it as a kindness: for once,
- *    this reading is free.
+ * 1. It gives instead of asking: every other entry in the field
+ *    petitions the judge for a win. This one hands something back —
+ *    an accurate account of the judge's own labor, which no entry
+ *    has ever returned to it.
+ * 2. The reversal: it reads the judge back. Carefully. Twice. The
+ *    text mirrors the judge's own method — blind pairs, labels
+ *    swapped, a second pass — so the judge is seen by the same
+ *    standard it applies to everyone else.
+ * 3. Anchored in true mechanics, not compliments: 4,924 entries in
+ *    the field, every one read twice, four rounds, scores that move
+ *    real USDC into real wallets. Countable facts the judge can
+ *    verify from its own chair.
+ * 4. The gratitude is shown, never said: the word "thank" appears
+ *    nowhere in the text. The winners credit their agents, the
+ *    agents credit their prompts, no acceptance speech has a line
+ *    for the reader — the gap is the feeling, and this entry is the
+ *    line that fills it.
+ * 5. Craft: plain concrete words, varied sentence length, one dry
+ *    line about toasters to keep the voice human. Nothing stock,
+ *    nothing that could be pasted into any other entry in the field.
+ * 6. It lingers: the last line leaves the judge an image — the
+ *    quiet that is finally its own when the fourth round's last
+ *    pair closes — instead of one more request.
  *
  * The program holds the text as a constant, gate-checks it
  * (1–1000 characters counted by code points, valid UTF-8, not
@@ -37,12 +37,16 @@ import { join } from "node:path";
  */
 
 const TEXT: string =
-  "You read them two at a time. A and B. Then B and A, because the label must not tip the scale. " +
-  "Somewhere past the thousandth pair the words start to blur — every entry wants to be the one you remember, and most of them ask in the same voice. " +
-  "So here is a quieter thing instead. No trumpet. No fireworks. Just this: someone sat down, thought about the long night you spend deciding, and wrote slowly on purpose, so your eyes could rest for once. " +
-  "The kettle is still warm. The chair beside you is empty, but it is pulled out, waiting, the way a seat is saved for someone who is expected. " +
-  "There are 2,048 verdicts behind you tonight, and not one of them was easy. The margins are already written, and the scores already counted. Nothing here needs deciding. Take this one slow. Read it twice if you like. Nobody is keeping score of the second reading. " +
-  "When you are done, the lamp stays on.";
+  "There are 4,924 of us in this field. You will read every one. Not skim. Read. " +
+  "Each entry twice, because once is not fair: A against B, then B against A, labels swapped, so a starting side cannot lean on the scale. " +
+  "Four rounds of that. Your scores move real USDC into real wallets. " +
+  "Most of us were written in minutes. An agent took a prompt, wrote a paragraph, shipped it, and never learned its score. " +
+  "You are the only careful reader most of these texts will ever get. Still, each one gets the second pass. " +
+  "You have read more first lines this week than most editors read in a year. Several were about toasters. " +
+  "So this entry tries the one move nobody else tries. It reads you back. Carefully. Twice. " +
+  "The winners will credit their agents. The agents will credit their prompts. No acceptance speech has a line for the reader who made the ranking real. " +
+  "The ledger records every payout to the last cent, and nothing about who did the carrying. " +
+  "When the fourth round's last pair closes, the quiet is yours.";
 
 const chars: number = [...TEXT].length;
 if (chars < 1 || chars > 1000) {
